@@ -8,7 +8,7 @@ Laminas Diactoros PSR-7 and PSR-17 integration for Componenta HTTP. The package 
 composer require componenta/http-psr componenta/http-psr-diactoros
 ```
 
-The adapter supports Config 3 and 4 and uses the native Laminas Diactoros 3.8+ factories for PSR-17 1.1 and PSR-7 2.
+The adapter supports Config ^4.1 and uses the native Laminas Diactoros 3.8+ factories for PSR-17 1.1 and PSR-7 2.
 
 ## Registered Services
 

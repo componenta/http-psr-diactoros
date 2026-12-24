@@ -8,7 +8,7 @@
 composer require componenta/http-psr componenta/http-psr-diactoros
 ```
 
-Адаптер поддерживает Config 3 и 4 и использует фабрики Laminas Diactoros начиная с 3.8 для PSR-17 1.1 и PSR-7 2.
+Адаптер поддерживает Config ^4.1 и использует фабрики Laminas Diactoros начиная с 3.8 для PSR-17 1.1 и PSR-7 2.
 
 ## Что регистрирует пакет
 
